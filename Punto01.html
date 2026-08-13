@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title> StoreApp </title>
+  </head>
+
+  <body>
+    <h1 id="titulo"> StoreApp - Inventario </h1>
+
+    <p id="mensaje"> Producto disponible </p>
+
+    <div id="Producto" class="card" data-id="P001" data-precio="4800000" title="Producto Tecnologico">
+        <h2> Laptop Lenovo </h2>
+
+        <p id="precio"> Precio: $4.800.000 </p>
+
+        <p id="stock"> Stock: 5 </p>
+    </div>
+    <button id="destacar"> Destacar </button>
+    <button id="desactivar"> Desactivar </button>
+    <script src="./Indice.js" src="./Estyle.css">
+        <style>
+            .card {
+                width: 300 px;
+                padding: 20 px;
+                margin: 20 px;
+                border: 2 px solid #ccc;
+            }
+            .destacar{
+                background-color: #fff3cd;
+            }
+            .inactiva{
+                opacity: 0.5;
+            }
+    </style>
+    </script>
+  </body>
+</html>
